@@ -17,10 +17,13 @@ class Program
         {
             Console.WriteLine("STANDARD DETAILS");
             Console.WriteLine(e.GetStandardDetails());
+            Console.WriteLine();
             Console.WriteLine("FULL DETAILS");
             Console.WriteLine(e.GetFullDetails());
+            Console.WriteLine();
             Console.WriteLine("SHORT DESCRIPTION");
             Console.WriteLine(e.GetShortDescription());
+            Console.WriteLine();
         }
     }
 }

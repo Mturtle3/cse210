@@ -25,16 +25,6 @@ public abstract class Event
                $"Address: {_address.MakeAddress()}";
     }
 
-    protected string GetTitle()
-    {
-        return _title;
-    }
-
-    protected string GetDate()
-    {
-        return _date;
-    }
-
     public abstract string GetFullDetails();
 
     public abstract string GetEventType();
