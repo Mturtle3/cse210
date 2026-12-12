@@ -1,7 +1,3 @@
-using System.ComponentModel.DataAnnotations;
-using System.Reflection;
-using System.Transactions;
-
 public class Video
 {
     private string _title;
